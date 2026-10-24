@@ -1,0 +1,165 @@
+@import "tailwindcss";
+@import "react-day-picker/style.css";
+
+@theme {
+  --color-background: #fff9fc;
+  --color-foreground: #3b2457;
+  --color-card: #ffffff;
+  --color-card-foreground: #3b2457;
+  --color-muted: #ffe6f3;
+  --color-muted-foreground: #7a5a8a;
+  --color-primary: #ff3d8a;
+  --color-primary-foreground: #fff9fc;
+  --color-accent: #1ecad3;
+  --color-accent-foreground: #083b3e;
+  --color-border: #f4cce0;
+  --color-ring: #ff3d8a;
+  --color-ink: #6c3ce0;
+  --color-ink-foreground: #fff9fc;
+  --color-cream: #fff9fc;
+  --color-sun: #ffd54a;
+  --color-destructive: #d92d20;
+
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+
+  --radius-xs: 0.35rem;
+  --radius-sm: 0.6rem;
+  --radius-md: 0.9rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-2xl: 2.25rem;
+
+  --shadow-border:
+    0px 0px 0px 1px rgba(255, 61, 138, 0.08),
+    0px 1px 2px -1px rgba(59, 36, 87, 0.06),
+    0px 6px 16px -8px rgba(108, 60, 224, 0.16);
+  --shadow-border-hover:
+    0px 0px 0px 1px rgba(255, 61, 138, 0.16),
+    0px 1px 2px -1px rgba(59, 36, 87, 0.08),
+    0px 10px 24px -10px rgba(30, 202, 211, 0.28);
+  --tracking-eyebrow: 0.16em;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  html,
+  body,
+  #app {
+    min-height: 100%;
+    background: var(--color-background);
+    color: var(--color-foreground);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.55;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  img:not(.logo) {
+    outline: 1px solid rgba(59, 36, 87, 0.08);
+    outline-offset: -1px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.rdp-root {
+  --rdp-accent-color: var(--color-primary);
+  --rdp-accent-background-color: color-mix(in oklab, var(--color-primary) 14%, var(--color-card));
+  --rdp-day-height: 44px;
+  --rdp-day-width: 44px;
+  --rdp-day_button-height: 40px;
+  --rdp-day_button-width: 40px;
+  --rdp-day_button-border-radius: 999px;
+  --rdp-selected-border: 2px solid var(--color-primary);
+  --rdp-today-color: var(--color-accent);
+  --rdp-nav_button-height: 44px;
+  --rdp-nav_button-width: 44px;
+  --rdp-disabled-opacity: 0.35;
+  font-family: var(--font-sans);
+  color: var(--color-foreground);
+}
+
+.rdp-root .rdp-month_caption {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.rdp-root .rdp-weekday {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
+  opacity: 1;
+}
+
+.rdp-root .rdp-day_button {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.rdp-root .rdp-selected .rdp-day_button {
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  border-color: var(--color-primary);
+}
+
+.rdp-root .rdp-booked .rdp-day_button {
+  text-decoration: line-through;
+  color: var(--color-muted-foreground);
+}
+
+.rdp-root .rdp-limited:not(.rdp-selected) .rdp-day_button {
+  box-shadow: inset 0 -2px 0 0 var(--color-accent);
+}
+
+.rdp-root .rdp-button_previous,
+.rdp-root .rdp-button_next {
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: var(--color-card);
+}
+
+.rdp-root .rdp-today:not(.rdp-selected) .rdp-day_button {
+  font-weight: 700;
+}
