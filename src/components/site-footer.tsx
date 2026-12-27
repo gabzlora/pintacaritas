@@ -1,6 +1,12 @@
 import { Link } from "@/lib/link";
 import { Logo } from "@/components/mark";
-import { SITE_DOMAIN, SITE_TAGLINE, STUDIO_EMAIL, WHATSAPP_DISPLAY, WHATSAPP_HREF } from "@/lib/catalog";
+import {
+  SITE_DOMAIN,
+  SITE_TAGLINE,
+  STUDIO_EMAIL,
+  WHATSAPP_DISPLAY,
+  WHATSAPP_HREF,
+} from "@/lib/catalog";
 import { useT } from "@/lib/i18n";
 
 export function SiteFooter() {
@@ -13,7 +19,9 @@ export function SiteFooter() {
             <Logo className="h-40" />
           </div>
           <p className="font-display text-lg tracking-tight text-sun">{SITE_TAGLINE}</p>
-          <p className="max-w-sm text-sm leading-relaxed text-ink-foreground/80">{t("footer.body")}</p>
+          <p className="max-w-sm text-sm leading-relaxed text-ink-foreground/80">
+            {t("footer.body")}
+          </p>
           <p className="text-sm text-ink-foreground/60">{SITE_DOMAIN}</p>
         </div>
         <div className="space-y-3 text-sm">

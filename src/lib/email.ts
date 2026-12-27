@@ -2,14 +2,7 @@ import { format } from "date-fns";
 import { parseDateKey } from "@/lib/availability";
 import type { BookingRequest } from "@/lib/bookings";
 import { AREAS, SITE_DOMAIN, STUDIO_EMAIL, TIME_WINDOWS } from "@/lib/catalog";
-import {
-  dateLocaleOf,
-  eventName,
-  pkgName,
-  timeName,
-  useI18n,
-  type Locale,
-} from "@/lib/i18n";
+import { dateLocaleOf, eventName, pkgName, timeName, useI18n, type Locale } from "@/lib/i18n";
 
 export function bookingEmailBody(request: BookingRequest, locale: Locale): string {
   const parsed = parseDateKey(request.date);

@@ -11,7 +11,9 @@ export default function RequestsPage() {
         <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
           {t("requests.kicker")}
         </p>
-        <h1 className="mt-2 font-display text-4xl tracking-tight sm:text-5xl">{t("requests.title")}</h1>
+        <h1 className="mt-2 font-display text-4xl tracking-tight sm:text-5xl">
+          {t("requests.title")}
+        </h1>
         <p className="mt-4 text-muted-foreground">{t("requests.body", { email: STUDIO_EMAIL })}</p>
         <div className="mt-10">
           <RequestList />

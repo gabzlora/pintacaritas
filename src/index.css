@@ -31,12 +31,10 @@
   --radius-2xl: 2.25rem;
 
   --shadow-border:
-    0px 0px 0px 1px rgba(255, 61, 138, 0.08),
-    0px 1px 2px -1px rgba(59, 36, 87, 0.06),
+    0px 0px 0px 1px rgba(255, 61, 138, 0.08), 0px 1px 2px -1px rgba(59, 36, 87, 0.06),
     0px 6px 16px -8px rgba(108, 60, 224, 0.16);
   --shadow-border-hover:
-    0px 0px 0px 1px rgba(255, 61, 138, 0.16),
-    0px 1px 2px -1px rgba(59, 36, 87, 0.08),
+    0px 0px 0px 1px rgba(255, 61, 138, 0.16), 0px 1px 2px -1px rgba(59, 36, 87, 0.08),
     0px 10px 24px -10px rgba(30, 202, 211, 0.28);
   --tracking-eyebrow: 0.16em;
 }

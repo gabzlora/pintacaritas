@@ -4,14 +4,7 @@ import { SiteShell } from "@/components/site-shell";
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/mark";
 import { BALLOONS, LOOKS, PACKAGES, STUDIO_EMAIL } from "@/lib/catalog";
-import {
-  areaTravel,
-  balloonBlurb,
-  pkgDuration,
-  pkgName,
-  pkgNote,
-  useT,
-} from "@/lib/i18n";
+import { areaTravel, balloonBlurb, pkgDuration, pkgName, pkgNote, useT } from "@/lib/i18n";
 import type { AreaId } from "@/lib/catalog";
 
 export default function Home() {
@@ -38,7 +31,9 @@ function Hero() {
   return (
     <section className="mx-auto grid max-w-6xl items-center gap-8 px-4 py-8 sm:px-6 lg:grid-cols-2 lg:py-12">
       <div className="flex flex-col justify-center py-2">
-        <p className="text-xs font-bold tracking-eyebrow text-accent uppercase">{t("hero.kicker")}</p>
+        <p className="text-xs font-bold tracking-eyebrow text-accent uppercase">
+          {t("hero.kicker")}
+        </p>
         <h1 className="mt-4 font-display text-5xl leading-tight tracking-tight sm:text-6xl">
           {t("hero.title")}
         </h1>
@@ -93,8 +88,12 @@ function LooksStrip() {
     <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
       <div className="flex items-end justify-between gap-4">
         <div>
-          <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">{t("looks.kicker")}</p>
-          <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">{t("looks.homeTitle")}</h2>
+          <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
+            {t("looks.kicker")}
+          </p>
+          <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">
+            {t("looks.homeTitle")}
+          </h2>
         </div>
         <Button asChild variant="link" className="hidden sm:inline-flex">
           <Link to="/looks">
@@ -169,7 +168,9 @@ function Packages() {
   return (
     <section className="bg-ink text-ink-foreground">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <p className="text-xs font-medium tracking-eyebrow text-cream/70 uppercase">{t("packages.kicker")}</p>
+        <p className="text-xs font-medium tracking-eyebrow text-cream/70 uppercase">
+          {t("packages.kicker")}
+        </p>
         <h2 className="mt-2 max-w-lg font-display text-3xl tracking-tight text-cream sm:text-4xl">
           {t("packages.title")}
         </h2>
@@ -179,7 +180,9 @@ function Packages() {
               key={item.id}
               className="flex flex-col rounded-2xl bg-ink-foreground/6 p-5 ring-1 ring-ink-foreground/10"
             >
-              <p className="font-display text-2xl tracking-tight text-cream">{pkgName(locale, item.id)}</p>
+              <p className="font-display text-2xl tracking-tight text-cream">
+                {pkgName(locale, item.id)}
+              </p>
               <p className="mt-1 text-sm text-ink-foreground/70">
                 {t("packages.kids", { count: item.faces })} · {pkgDuration(locale, item.id)}
                 {item.balloons ? ` · ${t("packages.balloons")}` : ""}
@@ -213,7 +216,9 @@ function HowItWorks() {
   ];
   return (
     <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-      <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">{t("how.kicker")}</p>
+      <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
+        {t("how.kicker")}
+      </p>
       <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">{t("how.title")}</h2>
       <ol className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
         {steps.map((step) => (
@@ -248,12 +253,17 @@ function ServiceArea() {
         />
       </div>
       <div>
-        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">{t("area.kicker")}</p>
+        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
+          {t("area.kicker")}
+        </p>
         <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">{t("area.title")}</h2>
         <p className="mt-4 text-muted-foreground">{t("area.body")}</p>
         <ul className="mt-6 grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
           {areas.map(([name, id]) => (
-            <li key={name} className="flex items-baseline justify-between gap-3 border-b border-border py-2">
+            <li
+              key={name}
+              className="flex items-baseline justify-between gap-3 border-b border-border py-2"
+            >
               <span className="font-medium">{name}</span>
               <span className="text-muted-foreground">{areaTravel(locale, id)}</span>
             </li>
@@ -274,8 +284,12 @@ function Words() {
   return (
     <section className="bg-card">
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">{t("quotes.kicker")}</p>
-        <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">{t("quotes.title")}</h2>
+        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
+          {t("quotes.kicker")}
+        </p>
+        <h2 className="mt-2 font-display text-3xl tracking-tight sm:text-4xl">
+          {t("quotes.title")}
+        </h2>
         <ul className="mt-10 grid gap-6 lg:grid-cols-3">
           {quotes.map((item) => (
             <li key={item.a} className="flex flex-col rounded-2xl bg-background p-6 shadow-border">
