@@ -27,13 +27,7 @@ import {
 } from "@/lib/availability";
 import { useBookings, type BookingRequest } from "@/lib/bookings";
 import { bookingMailto, openStudioMailto } from "@/lib/email";
-import {
-  eventName,
-  pkgDuration,
-  pkgName,
-  timeName,
-  useT,
-} from "@/lib/i18n";
+import { eventName, pkgDuration, pkgName, timeName, useT } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -47,10 +41,7 @@ export function BookingWizard({ initialDate, initialPackage }: Props) {
   const { t, locale, dateLocale } = useT();
   const addRequest = useBookings((s) => s.addRequest);
   const existing = useBookings((s) => s.requests);
-  const takenKeys = useMemo(
-    () => new Set(existing.map((request) => request.date)),
-    [existing],
-  );
+  const takenKeys = useMemo(() => new Set(existing.map((request) => request.date)), [existing]);
 
   const { minDate, maxDate } = useMemo(() => bookingWindow(), []);
   const [date, setDate] = useState<Date | undefined>(() => {
@@ -475,7 +466,9 @@ export function BookingWizard({ initialDate, initialPackage }: Props) {
             {t("wizard.send")}
             <ChevronRight />
           </Button>
-          <p className="text-xs text-muted-foreground">{t("wizard.sendHelp", { email: STUDIO_EMAIL })}</p>
+          <p className="text-xs text-muted-foreground">
+            {t("wizard.sendHelp", { email: STUDIO_EMAIL })}
+          </p>
         </form>
       </section>
     </div>
@@ -539,7 +532,8 @@ export function RequestList() {
               <div>
                 <dt className="text-muted-foreground">{t("wizard.package")}</dt>
                 <dd>
-                  {pkgName(locale, request.packageId)} · {t("packages.kids", { count: request.faces })}
+                  {pkgName(locale, request.packageId)} ·{" "}
+                  {t("packages.kids", { count: request.faces })}
                   {request.balloons ? t("wizard.balloonTag") : ""}
                 </dd>
               </div>

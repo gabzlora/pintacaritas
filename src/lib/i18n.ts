@@ -21,7 +21,8 @@ const en = {
   "hero.body":
     "Face paint and balloon figures for birthdays from Bávaro to Cap Cana. Hypoallergenic cake, twisted dogs and unicorns, then we pack out before cake.",
   "hero.browse": "Browse looks",
-  "hero.logoAlt": "Pintacaritas.do logo — smiling girl with butterfly face paint, sonrisas en cada color",
+  "hero.logoAlt":
+    "Pintacaritas.do logo — smiling girl with butterfly face paint, sonrisas en cada color",
 
   "proof.paint": "Paint safe for kids",
   "proof.balloons": "Balloon figures",
@@ -148,8 +149,7 @@ const en = {
   "requests.body":
     "Each request is written to {email}. Keep a copy here until we confirm on WhatsApp.",
   "requests.emptyTitle": "No dates on hold yet",
-  "requests.emptyBody":
-    "Request a day on the calendar. We email {email} and confirm on WhatsApp.",
+  "requests.emptyBody": "Request a day on the calendar. We email {email} and confirm on WhatsApp.",
 
   "wizard.step1": "Step 1",
   "wizard.pickDate": "Pick a date",
@@ -275,7 +275,8 @@ const es: Record<keyof typeof en, string> = {
   "pkg.mini.note": "Una mesa corta de pintura para un cumpleaños chiquito.",
   "pkg.fiesta.name": "Fiesta",
   "pkg.fiesta.duration": "2 horas",
-  "pkg.fiesta.note": "Pintura facial y figuras de globos: perros, espadas, unicornios y personajes.",
+  "pkg.fiesta.note":
+    "Pintura facial y figuras de globos: perros, espadas, unicornios y personajes.",
   "pkg.villa.name": "Villa",
   "pkg.villa.duration": "3 horas",
   "pkg.villa.note": "Dos artistas. Pintura y globos para que no se arme fila.",

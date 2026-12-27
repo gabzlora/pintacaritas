@@ -12,7 +12,9 @@ export default function BookPage() {
   return (
     <SiteShell>
       <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
-        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">{t("book.kicker")}</p>
+        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
+          {t("book.kicker")}
+        </p>
         <h1 className="mt-2 max-w-xl font-display text-4xl tracking-tight sm:text-5xl">
           {t("book.title")}
         </h1>

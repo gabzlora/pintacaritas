@@ -1,13 +1,7 @@
 import { cn } from "@/lib/utils";
 import { SITE_NAME } from "@/lib/catalog";
 
-export function Logo({
-  className,
-  alt = SITE_NAME,
-}: {
-  className?: string;
-  alt?: string;
-}) {
+export function Logo({ className, alt = SITE_NAME }: { className?: string; alt?: string }) {
   return (
     <img
       src="/images/logo.png"

@@ -10,7 +10,9 @@ export default function LooksPage() {
   return (
     <SiteShell>
       <main className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
-        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">{t("looks.kicker")}</p>
+        <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
+          {t("looks.kicker")}
+        </p>
         <h1 className="mt-2 max-w-xl font-display text-4xl tracking-tight sm:text-5xl">
           {t("looks.pageTitle")}
         </h1>
@@ -35,7 +37,9 @@ export default function LooksPage() {
           <p className="text-xs font-medium tracking-eyebrow text-primary uppercase">
             {t("balloons.kicker")}
           </p>
-          <h2 className="mt-2 max-w-xl font-display text-4xl tracking-tight">{t("balloons.pageTitle")}</h2>
+          <h2 className="mt-2 max-w-xl font-display text-4xl tracking-tight">
+            {t("balloons.pageTitle")}
+          </h2>
           <p className="mt-4 max-w-xl text-muted-foreground">{t("balloons.pageBody")}</p>
           <ul className="mt-10 grid gap-8 sm:grid-cols-2">
             {BALLOONS.map((item) => (
@@ -48,7 +52,9 @@ export default function LooksPage() {
                   />
                 </div>
                 <h3 className="mt-4 font-display text-3xl tracking-tight">{item.name}</h3>
-                <p className="mt-1 text-sm text-muted-foreground">{balloonBlurb(locale, item.id)}</p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {balloonBlurb(locale, item.id)}
+                </p>
               </li>
             ))}
           </ul>

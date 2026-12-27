@@ -16,7 +16,10 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border/70 bg-background/90 backdrop-blur-md">
       <div className="mx-auto flex min-h-24 max-w-6xl items-center justify-between gap-3 px-3 py-1.5 sm:px-6">
-        <Link to="/" className="flex size-[5.5rem] shrink-0 overflow-hidden rounded-full sm:size-24">
+        <Link
+          to="/"
+          className="flex size-[5.5rem] shrink-0 overflow-hidden rounded-full sm:size-24"
+        >
           <Logo className="size-full object-cover" />
         </Link>
         <nav className="hidden items-center gap-6 text-sm font-semibold text-muted-foreground md:flex">
